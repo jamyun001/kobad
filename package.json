@@ -1,0 +1,30 @@
+{
+  "name": "kobad",
+  "version": "1.0.0",
+  "description": "욕설 탐지 모듈 ( 변형 감지 )",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "kobad": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "korean",
+    "profanity",
+    "badword",
+    "filter",
+    "욕설",
+    "필터"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
